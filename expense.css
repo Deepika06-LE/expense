@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6f86d6, #48c6ef);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.tracker-card {
+    background: white;
+    width: 380px;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    color: #333;
+}
+
+.tracker-card h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1b1f3b;
+}
+
+#balance {
+    font-size: 32px;
+    margin: 15px 0;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+input {
+    width: calc(50% - 10px);
+    padding: 10px;
+    margin: 10px 5px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 15px;
+}
+
+#add-btn {
+    width: 100%;
+    background: #1b1f3b;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+#add-btn:hover {
+    background:blue#0f1630;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 18px;
+}
+
+li {
+    background: #f4f4f4;
+    padding: 10px 14px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+}
+
+li button {
+    background:pink #e74c3c;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+li button:hover {
+    background:green #c0392b;
+}
